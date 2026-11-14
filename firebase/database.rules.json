@@ -1,0 +1,16 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "presence": {
+      "state": {
+        ".read": true,
+        ".write": false
+      }
+    },
+    "health": {
+      ".read": true,
+      ".write": false
+    }
+  }
+}
