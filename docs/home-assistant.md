@@ -62,7 +62,8 @@ HA (or its network) is visible from outside:
   (HA local time in the key). Days older than 30 are pruned at 00:05. Gaps in
   the log are the outages.
 
-Both `/health` and `/presence/state` are publicly readable; nothing is publicly
+Only `/health/last` and `/presence/state` are publicly readable (the log is
+private); nothing is publicly
 writable. The RTDB security rules live in `firebase/database.rules.json`. Apply
 them with `./scripts/deploy-firebase-rules.sh` (uses the RTDB secret from
 `homeassistant/secrets.yaml`). Edit that file, not the Firebase console.

@@ -9,8 +9,10 @@
       }
     },
     "health": {
-      ".read": true,
-      ".write": false
+      "last": {
+        ".read": true,
+        ".write": false
+      }
     }
   }
 }
